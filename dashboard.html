@@ -149,7 +149,7 @@
             <div class="demos-grid">
                 <div class="demo-card">
                     <div class="demo-preview">
-                        <iframe src="sliders.html" frameborder="0" scrolling="no"></iframe>
+                        <iframe src="sliders.html" scrolling="no"></iframe>
                     </div>
                     <div class="demo-info">
                         <h3 class="demo-title">Interactive Sliders</h3>
@@ -167,7 +167,7 @@
 
                 <div class="demo-card">
                     <div class="demo-preview">
-                        <iframe src="tetra.html" frameborder="0" scrolling="no"></iframe>
+                        <iframe src="tetra.html" scrolling="no"></iframe>
                     </div>
                     <div class="demo-info">
                         <h3 class="demo-title">3D Tetrahedron</h3>
@@ -185,7 +185,7 @@
 
                 <div class="demo-card">
                     <div class="demo-preview">
-                        <iframe src="index.html" frameborder="0" scrolling="no"></iframe>
+                        <iframe src="index.html" scrolling="no"></iframe>
                     </div>
                     <div class="demo-info">
                         <h3 class="demo-title">Draggable Elements</h3>
@@ -300,30 +300,26 @@
                 <div class="tech-card">
                     <h3>Coordinate Encoding</h3>
                     <div class="code-block">
-                        <code>
-// Two's complement encoding<br>
-const encv = (v) => (v < 0) ? -~-v | 0b1000 : v<br>
-const decv = (v) => (v > 7) ? ~((v-2) & 0b111) : v<br>
-<br>
-// Range: -7 to +7 (4-bit)<br>
-// Compact URL representation<br>
-// f6://0n003nd4
-                        </code>
+                        <pre><code>// Two's complement encoding
+const encv = (v) => (v < 0) ? -~-v | 0b1000 : v
+const decv = (v) => (v > 7) ? ~((v-2) & 0b111) : v
+
+// Range: -7 to +7 (4-bit)
+// Compact URL representation
+// f6://0n003nd4</code></pre>
                     </div>
                 </div>
 
                 <div class="tech-card">
                     <h3>Polygon Generation</h3>
                     <div class="code-block">
-                        <code>
-// Regular polygon points<br>
-const polygon = (n) => [...Array(n).keys()]<br>
-  .map((v,i,arr)=>(i/arr.length)*Math.PI * 2)<br>
-  .map(angl=>[Math.sin(angl),Math.cos(angl)])<br>
-<br>
-// Supports n-sided polygons<br>
-// SVG path generation
-                        </code>
+                        <pre><code>// Regular polygon points
+const polygon = (n) => [...Array(n).keys()]
+  .map((v,i,arr)=>(i/arr.length)*Math.PI * 2)
+  .map(angl=>[Math.sin(angl),Math.cos(angl)])
+
+// Supports n-sided polygons
+// SVG path generation</code></pre>
                     </div>
                 </div>
 
