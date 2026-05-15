@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>SupraLibrix Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1 class="dashboard-title">
+                    <span class="logo-icon">⬡</span>
+                    SupraLibrix
+                </h1>
+                <p class="dashboard-subtitle">Interactive Geometric Visualization Library</p>
+            </div>
+            <nav class="dashboard-nav">
+                <a href="#overview" class="nav-link active">Overview</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#demos" class="nav-link">Demos</a>
+                <a href="#use-cases" class="nav-link">Use Cases</a>
+                <a href="https://github.com/Violet-Site-Systems/SupraLibrix" target="_blank" class="nav-link">GitHub</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="overview" class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-title">Transform Your Data Visualizations</h2>
+                <p class="hero-description">
+                    SupraLibrix provides powerful tools for creating interactive geometric visualizations 
+                    using SVG, CSS3 transforms, and efficient coordinate encoding systems.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Polygon Types</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3D</div>
+                        <div class="stat-label">Rendering</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Interactive</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section id="features" class="features-section">
+            <h2 class="section-title">Core Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="white" stroke-width="3"/>
+                            <circle cx="24" cy="24" r="4" fill="white"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">SVG Shapes</h3>
+                    <p class="feature-description">
+                        Dynamic rendering of circles, triangles, and n-sided polygons with customizable styling and animations.
+                    </p>
+                    <a href="sliders.html" class="feature-link">View Demo →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="24,8 8,40 40,40" fill="none" stroke="white" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">3D Transforms</h3>
+                    <p class="feature-description">
+                        CSS3 3D transformations for creating immersive tetrahedron visualizations with smooth animations.
+                    </p>
+                    <a href="tetra.html" class="feature-link">View Demo →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="20" width="40" height="8" rx="4" fill="none" stroke="white" stroke-width="3"/>
+                            <circle cx="12" cy="24" r="6" fill="white"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Interactive Sliders</h3>
+                    <p class="feature-description">
+                        Custom-styled range sliders with polygon-shaped thumbs and gradient backgrounds for intuitive controls.
+                    </p>
+                    <a href="sliders.html" class="feature-link">View Demo →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 4 L8 16 L8 32 L24 44 L40 32 L40 16 Z" fill="none" stroke="white" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Draggable Elements</h3>
+                    <p class="feature-description">
+                        Fully interactive drag-and-drop functionality with boundary constraints and real-time position tracking.
+                    </p>
+                    <a href="index.html" class="feature-link">View Demo →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="32" height="32" fill="none" stroke="white" stroke-width="3"/>
+                            <line x1="8" y1="16" x2="40" y2="16" stroke="white" stroke-width="2"/>
+                            <line x1="8" y1="24" x2="40" y2="24" stroke="white" stroke-width="2"/>
+                            <line x1="8" y1="32" x2="40" y2="32" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Coordinate Encoding</h3>
+                    <p class="feature-description">
+                        Efficient two's complement encoding system for compact representation of signed integer coordinates.
+                    </p>
+                    <a href="README.md" class="feature-link">Learn More →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="12" width="40" height="24" rx="4" fill="none" stroke="white" stroke-width="3"/>
+                            <circle cx="16" cy="24" r="6" fill="white"/>
+                            <circle cx="32" cy="24" r="6" fill="white"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Gradient Backgrounds</h3>
+                    <p class="feature-description">
+                        Rich color gradients including rainbow, grayscale, and custom multi-stop gradients for visual appeal.
+                    </p>
+                    <a href="sliders.html" class="feature-link">View Demo →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Demos Section -->
+        <section id="demos" class="demos-section">
+            <h2 class="section-title">Live Demos</h2>
+            <div class="demos-grid">
+                <div class="demo-card">
+                    <div class="demo-preview">
+                        <iframe src="sliders.html" scrolling="no"></iframe>
+                    </div>
+                    <div class="demo-info">
+                        <h3 class="demo-title">Interactive Sliders</h3>
+                        <p class="demo-description">
+                            Custom-styled range inputs with polygon-shaped thumbs (circle, triangle, square, pentagon, hexagon, heptagon, octagon) 
+                            and gradient backgrounds.
+                        </p>
+                        <div class="demo-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Interactive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="demo-card">
+                    <div class="demo-preview">
+                        <iframe src="tetra.html" scrolling="no"></iframe>
+                    </div>
+                    <div class="demo-info">
+                        <h3 class="demo-title">3D Tetrahedron</h3>
+                        <p class="demo-description">
+                            Animated 3D tetrahedron using CSS3 transforms and SVG. Features smooth rotations and 
+                            perspective transformations.
+                        </p>
+                        <div class="demo-tags">
+                            <span class="tag">3D</span>
+                            <span class="tag">Animation</span>
+                            <span class="tag">SVG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="demo-card">
+                    <div class="demo-preview">
+                        <iframe src="index.html" scrolling="no"></iframe>
+                    </div>
+                    <div class="demo-info">
+                        <h3 class="demo-title">Draggable Elements</h3>
+                        <p class="demo-description">
+                            Drag and drop interface with SVG shapes on a colorful gradient background. 
+                            Includes touch support and boundary constraints.
+                        </p>
+                        <div class="demo-tags">
+                            <span class="tag">Drag & Drop</span>
+                            <span class="tag">Touch</span>
+                            <span class="tag">SVG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases Section -->
+        <section id="use-cases" class="use-cases-section">
+            <h2 class="section-title">Use Cases & Applications</h2>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-number">01</div>
+                    <h3 class="use-case-title">Data Visualization</h3>
+                    <p class="use-case-description">
+                        Create interactive charts and graphs with custom polygon markers. The coordinate encoding 
+                        system allows for compact data representation in URLs, making it easy to share visualizations.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Scatter plots with shape-coded data points</li>
+                        <li>URL-encoded visualization states</li>
+                        <li>Interactive legends with draggable elements</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-number">02</div>
+                    <h3 class="use-case-title">Educational Tools</h3>
+                    <p class="use-case-description">
+                        Build interactive geometry lessons demonstrating polygon properties, transformations, and 
+                        coordinate systems. The 3D tetrahedron helps visualize spatial relationships.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Interactive polygon demonstrations</li>
+                        <li>3D geometry visualization</li>
+                        <li>Two's complement binary encoding lessons</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-number">03</div>
+                    <h3 class="use-case-title">UI/UX Components</h3>
+                    <p class="use-case-description">
+                        Develop custom form controls and interactive elements with unique styling. The slider 
+                        components demonstrate advanced CSS customization techniques.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Custom range sliders with themed thumbs</li>
+                        <li>Draggable configuration panels</li>
+                        <li>Gradient-based color pickers</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-number">04</div>
+                    <h3 class="use-case-title">Gaming & Simulation</h3>
+                    <p class="use-case-description">
+                        Implement game elements using the coordinate encoding system for efficient state 
+                        representation. The draggable elements can serve as game pieces or interactive controls.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Board game interfaces</li>
+                        <li>Physics simulation controls</li>
+                        <li>Turn-based game state encoding</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-number">05</div>
+                    <h3 class="use-case-title">Scientific Computing</h3>
+                    <p class="use-case-description">
+                        Utilize the compact coordinate encoding for representing scientific data in limited-bandwidth 
+                        scenarios. Perfect for IoT devices and embedded systems.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Sensor data visualization</li>
+                        <li>Compact data transmission protocols</li>
+                        <li>Real-time monitoring dashboards</li>
+                    </ul>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-number">06</div>
+                    <h3 class="use-case-title">Design Systems</h3>
+                    <p class="use-case-description">
+                        Create consistent, reusable visual components across applications. The SVG-based approach 
+                        ensures scalability and maintains quality at any size.
+                    </p>
+                    <ul class="use-case-features">
+                        <li>Scalable icon systems</li>
+                        <li>Themed UI component libraries</li>
+                        <li>Responsive layout patterns</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specs Section -->
+        <section class="tech-specs-section">
+            <h2 class="section-title">Technical Specifications</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>Coordinate Encoding</h3>
+                    <div class="code-block">
+                        <pre><code>// Two's complement encoding
+const encv = (v) => (v < 0) ? -~-v | 0b1000 : v
+const decv = (v) => (v > 7) ? ~((v-2) & 0b111) : v
+
+// Range: -7 to +7 (4-bit)
+// Compact URL representation
+// f6://0n003nd4</code></pre>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Polygon Generation</h3>
+                    <div class="code-block">
+                        <pre><code>// Regular polygon points
+const polygon = (n) => [...Array(n).keys()]
+  .map((v,i,arr)=>(i/arr.length)*Math.PI * 2)
+  .map(angl=>[Math.sin(angl),Math.cos(angl)])
+
+// Supports n-sided polygons
+// SVG path generation</code></pre>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Supported Shapes</h3>
+                    <ul class="shapes-list">
+                        <li><span class="shape-bullet">●</span> Circle (n=0)</li>
+                        <li><span class="shape-bullet">▲</span> Triangle (n=3)</li>
+                        <li><span class="shape-bullet">■</span> Square (n=4)</li>
+                        <li><span class="shape-bullet">⬟</span> Pentagon (n=5)</li>
+                        <li><span class="shape-bullet">⬡</span> Hexagon (n=6)</li>
+                        <li><span class="shape-bullet">⬢</span> Heptagon (n=7)</li>
+                        <li><span class="shape-bullet">⬣</span> Octagon (n=8)</li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Browser Support</h3>
+                    <ul class="browser-list">
+                        <li>✓ Chrome/Edge (latest)</li>
+                        <li>✓ Firefox (latest)</li>
+                        <li>✓ Safari (latest)</li>
+                        <li>✓ Mobile browsers</li>
+                        <li>✓ Touch events</li>
+                        <li>✓ CSS3 transforms</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SupraLibrix</h4>
+                    <p>An open-source geometric visualization library</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="README.md">Documentation</a></li>
+                        <li><a href="index.html">Interactive Demo</a></li>
+                        <li><a href="sliders.html">Sliders</a></li>
+                        <li><a href="tetra.html">3D Tetrahedron</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com/Violet-Site-Systems/SupraLibrix">GitHub Repository</a></li>
+                        <li><a href="polygon.js">Polygon.js</a></li>
+                        <li><a href="lib/oklab/">OKLab Library</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SupraLibrix. Open Source Project.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .demo-card, .use-case-card, .tech-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
